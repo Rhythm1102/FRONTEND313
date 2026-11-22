@@ -1,0 +1,3 @@
+[build]
+    commnad="npm run build"
+    publish="dist"
