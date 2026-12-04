@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rhythm's Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <a href="#Contact">Work</a>
+    </nav>
+
+    <div class="banner">
+        <img src="banner.webp" alt="Website banner">
+        <div class="banner-text">Hey, I'm Rhythm</div>
+    </div>
+
+    <section id="about" class="about-section">
+        <img class="profile" src="photo.jpeg" alt="Profile photo">
+
+        <h2>Rhythm</h2>
+
+        <p class="about-text">
+            Hi, I'm Rhythm. I am 19 years old and a Software Engineering
+            student at Chitkara University. I like coding, listening to music,
+            and learning new things. I am learning C++, C#, HTML, CSS,
+            JavaScript, and embedded systems.
+        </p>
+    </section>
+
+    <hr class="divider">
+
+    <section id="work" class="work-section">
+        <h2 class="section-title">My Work</h2>
+
+        <div class="project-card">
+            <img class="project" src="calc.png" alt="Calculator project">
+
+            <div class="project-details">
+                <h3>Simple Calculator</h3>
+                <p>
+                    A calculator webpage that performs addition,
+                    subtraction, multiplication, and division.
+                </p>
+            </div>
+        </div>
+
+        <div class="project-card">
+            <img class="project" src="ss.png" alt="Monitoring system">
+
+            <div class="project-details">
+                <h3>Temperature and Light Monitoring System</h3>
+                <p>
+                    An Arduino IoT project that collects temperature
+                    and light data and sends it to ThingSpeak.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <section class="gallery-section">
+        <h2 class="section-title">Gallery</h2>
+
+        <div class="gallery">
+            <img class="gallery-img" src="photo1.jpg" alt="Photo 1">
+            <img class="gallery-img" src="photo2.jpg" alt="Photo 2">
+            <img class="gallery-img" src="photo3.jpg" alt="Photo 3">
+            <img class="gallery-img" src="photo4.jpg" alt="Photo 4">
+            <img class="gallery-img" src="photo5.jpg" alt="Photo 5">
+            <img class="gallery-img" src="photo6.jpg" alt="Photo 6">
+        </div>
+    </section>
+
+    <hr class="divider">
+
+    <section id="signup">
+        <div class="signup-card">
+
+            <h2 class="section-title">Sign Up for Our Daily Insider</h2>
+
+            <form id="subscribeForm">
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+
+                <button type="submit" class="signup-button">
+                    Subscribe
+                </button>
+            </form>
+
+            <p id="message"></p>
+            <script src="script.js"></script>
+
+        </div>
+    </section>
+
+
+
+
+
+</body>
+
+</html>
